@@ -13,25 +13,38 @@
 </head>
 
 <body>
+  <nav>
+    <ul>
+      <p id="content-title">Contents:</p>
+      <li><a href="#Problem-Statement">> Problem Statement</a></li>
+      <li><a href="#User-Research">> User Research</a></li>
+      <li><a href="#Storyboard">> Storyboard</a></li>
+      <li><a href="#Parallel-Prototype">> Parallel Prototype</a></li>
+      <li><a href="#Design-Goals">> Design Goals</a></li>
+      <li><a href="#Video-Walkthrough">> Video Walkthrough</a></li>
+      <li><a href="#Usability">> Findings</a></li>
+      <li><a href="#header">> Back to Top</a></li>
+    </ul>
+  </nav>
   <div id="header">
     <h1>DesignFeed</h1>
     <div>
-      <h3>Increasing Feedback on Wireframes</h3>
-      <p>CS188: Human-Computer Interaction</p>
-      <p>Project by 67AuraGoats</p>
+      <h3>Making Wireframe Feedback More Accessible</h3>
       <p>Sophie Kim, Harvey Nguyen, Maddy DeBord, Sri Kothapalli</p>
+      <p><i>CS188: Human-Computer Interaction</i></p>
+      <p>Group: 67AuraGoats</p>
     </div>
   </div>
   <div id="content">
 
-    <h2>✿ Problem Statement</h2>
+    <h2 id="Problem-Statement">✿ Problem Statement</h2>
     <p>
       Developers who aren’t involved in design typically rely on wireframes and
       mockups to develop websites; however, it is difficult to understand how to
       implement a design due to vague or incomplete details about behaviors and
       specifications.
     </p>
-    <h2>✿ User Research</h2>
+    <h2 id="User-Research">✿ User Research</h2>
     <p>
       Using semi-structured interviews with a target duration of thirty minutes,
       we gained valuable insight about the design process from product
@@ -64,7 +77,7 @@
         <h3>❀ Software Engineer</h3>
         <p>
           <b>Key Takeaways: </b>Already heavily utilizes AI within the design process.
-          Instead of worrying about the aesthetics of a page, the focus on the
+          Instead of worrying about the aesthetics of a page, he says the focus on the
           structure of a page is now accentuated.
         </p>
         <p>
@@ -77,17 +90,45 @@
       <li>
         <h3>❀ Technical Consultant</h3>
         <p>
-          <b>Key Takeaways: </b> User resaerch is only about five percent of their
+          <b>Key Takeaways: </b> User research is only about five percent of their
           process. Design and iteration process is much more time intensive.
         </p>
       </li>
     </ul>
-    <h2>✿ Storyboard</h2>
+    <h2 id="Storyboard">✿ Storyboard</h2>
     <iframe id="figma" style="border: 1px solid rgba(0, 0, 0, 0.1)" width="800" height="450"
       src="https://embed.figma.com/board/Gge9YnBJUL2iqgDc8Vw3nz/COMSCI188?node-id=0-1&embed-host=share"
       allowfullscreen></iframe>
-    <h2>✿ Parallel Prototype</h2>
-    <h2>✿ Design Goals</h2>
+    <h2 id="Parallel-Prototype">✿ Parallel Prototype</h2>
+    <p>Throughout our observations, we
+      found that navigating and exploring our core feature could be confusing and needed many attempts from users before
+      they
+      understood the functionality of our platform.
+    </p>
+    <br>
+    <div id="parallel">
+      <div id="parallel-1">
+        <image class="parallel-prototype" src="./design.png"></image>
+        <p><b>Version 1: </b>Figma Prototype</p>
+      </div>
+      <div id="parallel-2">
+        <image class="parallel-prototype" src="./production.png"></image>
+        <p><b>Version 2: </b> Web Prototype</p>
+
+
+      </div>
+      <div id="parallel-3">
+        <image class="parallel-prototype" src="./paper.png"></image>
+        <p><b>Version 3:</b> Paper Prototype</p>
+
+      </div>
+    </div>
+    <br>
+    <p>We decided to go with Version 2, which is also the version that we were developing earliest with our system.
+      We learned that people tend to prioritize and enjoy systems deemed familiar. This included a familiar dashboard,
+      fast
+      interaction reactions and inputs, as well as variable dimensions for the “sandbox” components.</p>
+    <h2 id="Design-Goals">✿ Design Goals</h2>
     <ul>
       <li>
         <h3>❀ Built-In Blocks and Editor Interface</h3>
@@ -107,9 +148,9 @@
           We have plans to implement this later on once the model becomes more accurate. </p>
       </li>
     </ul>
-    <h2>✿ Video Walkthrough</h2>
+    <h2 id="Video-Walkthrough">✿ Video Walkthrough</h2>
     <iframe id="walkthrough" src="https://drive.google.com/file/d/16IUrtYLilAXv1pPxOFnGjQRCIk3KnRcT/preview"></iframe>
-    <h2>✿ Usability Test Finding</h2>
+    <h2 id="Usability">✿ Usability Test Findings</h2>
     <p>Users reported the process of building a wireframe in-app to be relatively straightforward with its core
       components
       being intuitive. In the future, we would increase the amount of support for the design process itself, such as
