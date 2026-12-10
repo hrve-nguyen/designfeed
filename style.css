@@ -1,0 +1,96 @@
+:root {
+  --primary-color-1: #4ebfdf;
+  --primary-color-2: #fdffe5;
+  --tertiary-color: #ffffff;
+  --secondary-color-1: #a2cdfd;
+  --secondary-color-2: #a7e6ff;
+}
+* {
+  font-family: "Courier New", Courier, monospace;
+}
+#content {
+  margin: 0px auto;
+  width: 75%;
+  line-height: 1.5em;
+  padding-bottom: 100px;
+}
+
+body {
+  background-color: var(--primary-color-2);
+  margin: 0px;
+}
+
+p {
+  margin: 0px;
+  width: 70%;
+}
+
+h1,
+h2,
+h3 {
+  font-family: IBM Plex Mono;
+  color: #364455;
+}
+
+#header {
+  background-image: url(./background.png);
+  background-repeat: no-repeat;
+  height: 235px;
+  margin: 0px;
+  overflow: hidden;
+}
+
+#header h1 {
+  margin: 0px;
+  padding-top: 10px;
+  font-size: 3em;
+  margin: 0px auto;
+  margin-left: 40%;
+  width: 70%;
+  letter-spacing: 0.5em;
+}
+
+#header div {
+  align-content: center;
+  margin: 0 auto;
+  width: 70%;
+  margin-left: 45%;
+  margin-top: 10px;
+}
+
+#header p {
+  margin: 0px;
+  margin-bottom: 5px;
+  padding: 0px;
+}
+
+#header h3 {
+  margin: 0px;
+  padding-top: 10px;
+  margin-bottom: 10px;
+  letter-spacing: 0.2em;
+}
+
+h2 {
+  font-size: 2em;
+}
+
+p {
+  width: 70%;
+  padding-left: 20px;
+}
+
+li {
+  list-style-type: none;
+}
+
+#walkthrough {
+  width: 100%;
+  aspect-ratio: 2936/1618;
+  border: none;
+}
+
+#figma {
+  width: 100%;
+  height: 500px;
+}
